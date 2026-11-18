@@ -398,7 +398,7 @@
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--candle-glow);
-  min-width: 5.5rem;
+  min-width: 10rem;
   flex-shrink: 0;
 }
 

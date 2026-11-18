@@ -57,44 +57,49 @@ export const translations = {
       intro:
         'Développeuse full-stack spécialisée en JavaScript et TypeScript, avec une expérience en applications web, mobile et outils 3D interactifs. Attachée à la performance, à l’UX et à la qualité du code.',
       skills: {
-        atouts: {
-          title: 'Atouts',
-          items: [
-            'Autonomie',
-            'Rigueur',
-            'Capacité d’adaptation',
-            'Esprit d’équipe',
-          ],
+        langages: {
+          title: 'Langages',
+          items: ['JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3'],
         },
-        tech: {
-          title: 'Informatique',
+        frontend: {
+          title: 'Front-end',
           items: [
-            'HTML',
-            'CSS',
-            'JavaScript',
-            'TypeScript',
-            'React (Redux, Hooks)',
+            'React (Hooks, Redux)',
+            'Next.js',
             'Vue.js',
             'Three.js',
-            'Node.js',
-            'MongoDB',
-            'MySQL',
-            'REST API',
-            'Git',
-            'Shell script',
-            'Agile / SCRUM',
-            'Figma',
-            'Suite Adobe (Illustrator, InDesign, Premiere Pro)',
+            'SWR',
           ],
         },
-        competences: {
-          title: 'Compétences',
+        backend: {
+          title: 'Back-end',
+          items: ['Node.js', 'Express.js', 'API REST'],
+        },
+        mobile: {
+          title: 'Mobile',
+          items: ['React Native', 'Xcode', 'Android Studio'],
+        },
+        databases: {
+          title: 'Bases de données',
+          items: ['MongoDB (Mongoose)', 'MySQL'],
+        },
+        cloud: {
+          title: 'Cloud & tests',
+          items: ['AWS (Lambda, S3, CloudWatch)', 'Jest'],
+        },
+        methods: {
+          title: 'Méthodes',
           items: [
-            'Analyse de besoins utilisateur·trices',
-            'Méthodologie Agile',
-            'Amélioration continue',
+            'Agile / Scrum',
+            'Revues de code',
+            'Accessibilité',
+            'Analyse des besoins',
             'Veille technologique',
           ],
+        },
+        tools: {
+          title: 'Outils',
+          items: ['Git', 'Shell', 'Figma', 'Suite Adobe'],
         },
         interests: {
           title: 'Centres d’intérêt',
@@ -299,44 +304,49 @@ export const translations = {
       intro:
         'Full-stack developer specializing in JavaScript and TypeScript, with a background in web, mobile, and interactive 3D applications. Driven by performance, clean UX, and maintainable code.',
       skills: {
-        atouts: {
-          title: 'Strengths',
-          items: [
-            'Autonomy',
-            'Attention to detail',
-            'Adaptability',
-            'Team spirit',
-          ],
+        langages: {
+          title: 'Languages',
+          items: ['JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3'],
         },
-        tech: {
-          title: 'Technical',
+        frontend: {
+          title: 'Front-end',
           items: [
-            'HTML',
-            'CSS',
-            'JavaScript',
-            'TypeScript',
-            'React (Redux, Hooks)',
+            'React (Hooks, Redux)',
+            'Next.js',
             'Vue.js',
             'Three.js',
-            'Node.js',
-            'MongoDB',
-            'MySQL',
-            'REST API',
-            'Git',
-            'Shell script',
-            'Agile / SCRUM',
-            'Figma',
-            'Adobe Suite (Illustrator, InDesign, Premiere Pro)',
+            'SWR',
           ],
         },
-        competences: {
-          title: 'Skills',
+        backend: {
+          title: 'Back-end',
+          items: ['Node.js', 'Express.js', 'REST API'],
+        },
+        mobile: {
+          title: 'Mobile',
+          items: ['React Native', 'Xcode', 'Android Studio'],
+        },
+        databases: {
+          title: 'Databases',
+          items: ['MongoDB (Mongoose)', 'MySQL'],
+        },
+        cloud: {
+          title: 'Cloud & Testing',
+          items: ['AWS (Lambda, S3, CloudWatch)', 'Jest'],
+        },
+        methods: {
+          title: 'Methods',
           items: [
-            'User analysis',
-            'Agile methodology',
-            'Continuous improvement',
-            'IT monitoring',
+            'Agile / Scrum',
+            'Code reviews',
+            'Accessibility',
+            'Requirements analysis',
+            'Tech watch',
           ],
+        },
+        tools: {
+          title: 'Tools',
+          items: ['Git', 'Shell', 'Figma', 'Adobe Suite'],
         },
         interests: {
           title: 'Interests',
@@ -370,7 +380,7 @@ export const translations = {
           highlights: [
             'Designed and developed interactive digital systems in virtual and augmented reality using Unity',
             'Focused on UX/UI design, interactive content creation, and transmedia storytelling',
-            'Master’s thesis: ‘The role of imagery in animal exploitation: Perceptions from L214 protests against animal exploitation.’',
+            "Master’s thesis: ‘The role of imagery in animal exploitation: Perceptions from L214 protests against animal exploitation.’",
           ],
         },
         {
