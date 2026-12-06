@@ -85,7 +85,7 @@ h3 {
 }
 
 p {
-  font-size: clamp(1rem, 2vw, 1.125rem);
+  font-size: clamp(1.0625rem, 2.2vw, 1.1875rem);
   color: var(--moon-silver);
   max-width: 65ch;
   line-height: 1.8;

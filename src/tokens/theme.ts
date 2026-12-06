@@ -31,7 +31,7 @@ export type CatppuccinToken = keyof typeof catppuccin;
 
 export const cardAccents = {
   about: catppuccin.mauve,
-  formations: catppuccin.peach,
+  formations: catppuccin.maroon,
   experiences: catppuccin.blue,
   contact: catppuccin.teal,
   projects: catppuccin.pink,
@@ -75,7 +75,7 @@ export const cardBackgroundGradients: Record<
   readonly [string, string, string]
 > = {
   about: ['#1f1b2e', '#15131e', '#0e0c14'],
-  formations: ['#241c16', '#18130e', '#100d09'],
+  formations: ['#241a1e', '#181012', '#100a0c'],
   experiences: ['#141a26', '#0f131c', '#0a0d13'],
   contact: ['#132420', '#0e1815', '#090f0d'],
   projects: ['#241726', '#17101a', '#0f0a11'],

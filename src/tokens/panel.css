@@ -36,14 +36,14 @@
 
 .site-role {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   color: var(--candle-glow);
   opacity: 0.8;
 }
 
 .site-specialty {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--moon-silver);
   opacity: 0.7;
 }
@@ -60,7 +60,7 @@
   position: relative;
   overflow: visible;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--moon-silver);
   text-decoration: none;
   padding: 0.5rem 0.75rem;
@@ -256,7 +256,7 @@
 
 .hero-pitch {
   font-family: var(--font-primary);
-  font-size: 1rem;
+  font-size: 1.0625rem;
   color: var(--moon-silver);
   max-width: 45ch;
   line-height: 1.5;
@@ -265,7 +265,7 @@
 
 .hero-hint {
   font-family: var(--font-mono);
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   color: var(--magic-purple);
   opacity: 0.8;
   letter-spacing: 0.04em;
@@ -374,9 +374,10 @@
 }
 
 .modal-text {
-  font-size: 1rem;
+  font-size: 1.1875rem;
   line-height: 1.7;
-  color: var(--moon-silver);
+  color: var(--parchment);
+  opacity: 0.88;
   margin-bottom: 1.25rem;
   max-width: none;
 }
@@ -396,7 +397,7 @@
 
 .skill-card h3 {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--candle-glow);
   min-width: 10rem;
   flex-shrink: 0;
@@ -411,7 +412,7 @@
 }
 
 .skill-list li {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--moon-silver);
   border-bottom: 1px solid rgba(203, 166, 247, 0.2);
   padding-bottom: 1px;
@@ -453,12 +454,12 @@
 
 .degree-period {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--candle-glow);
 }
 
 .degree-school {
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   color: var(--sage);
 }
 
@@ -485,7 +486,7 @@
 }
 
 .degree-highlights li {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--moon-silver);
   padding-left: 1rem;
   position: relative;
@@ -512,7 +513,7 @@
   border-radius: 24px;
   color: #1e1e2e;
   font-family: var(--font-mono);
-  font-size: 0.725rem;
+  font-size: 0.8rem;
   font-weight: 500;
   text-decoration: none;
   transition:
@@ -582,13 +583,13 @@
 
 .project-meta {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--candle-glow);
   opacity: 0.85;
 }
 
 .project-description {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   line-height: 1.65;
   color: var(--moon-silver);
   margin-bottom: 0.75rem;
@@ -603,7 +604,7 @@
 }
 
 .project-tech-tag {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--moon-silver);
 }
 
@@ -623,7 +624,7 @@
   border-radius: 20px;
   color: var(--sage);
   font-family: var(--font-mono);
-  font-size: 0.775rem;
+  font-size: 0.8125rem;
   text-decoration: none;
   transition:
     background-color 0.22s ease,
@@ -707,7 +708,7 @@
   border: 1px solid rgba(148, 226, 213, 0.18);
   border-radius: 4px;
   color: var(--parchment);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   text-decoration: none;
   transition:
     background-color 0.22s ease,
@@ -771,7 +772,7 @@
   padding: 1rem 2rem;
   pointer-events: none;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--moon-silver);
   background: linear-gradient(transparent, rgba(17, 17, 27, 0.55));
 }
@@ -812,7 +813,7 @@
   }
 
   .site-role {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
     grid-row: 2;
     grid-column: 1 / -1;
   }
@@ -855,7 +856,7 @@
   }
 
   .site-role {
-    font-size: 0.65rem;
+    font-size: 0.75rem;
   }
 
   .menu-trigger {
@@ -906,13 +907,13 @@
   }
 
   .contact-link {
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     padding: 0.65rem 1rem;
   }
 
   .cv-download-btn {
     padding: 0.45rem 0.5rem 0.45rem 0.9rem;
-    font-size: 0.68rem;
+    font-size: 0.75rem;
   }
 
   .hero-overlay {
@@ -920,11 +921,11 @@
   }
 
   .hero-pitch {
-    font-size: 0.85rem;
+    font-size: 0.9375rem;
   }
 
   .hero-hint {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
   }
 }
 
@@ -938,7 +939,7 @@
   }
 
   .site-role {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
 }
 
